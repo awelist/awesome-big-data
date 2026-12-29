@@ -1,31 +1,32 @@
-# Awesome Big Data [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Big Data
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of frameworks, platforms, tools, architectures, and learning resources for **Big Data**, covering distributed storage, batch and stream processing, analytics engines, and large-scale data infrastructure.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
-- [Foundations & Concepts](#foundations--concepts)
-- [Distributed Storage & File Systems](#distributed-storage--file-systems)
+## Table of Contents
+
+- [Foundations & Concepts](#foundations-concepts)
+- [Distributed Storage & File Systems](#distributed-storage-file-systems)
 - [Data Processing Engines](#data-processing-engines)
-- [Streaming & Real-Time Processing](#streaming--real-time-processing)
-- [Query Engines & SQL on Big Data](#query-engines--sql-on-big-data)
-- [Data Warehousing & OLAP](#data-warehousing--olap)
+- [Streaming & Real-Time Processing](#streaming-real-time-processing)
+- [Query Engines & SQL on Big Data](#query-engines-sql-on-big-data)
+- [Data Warehousing & OLAP](#data-warehousing-olap)
 - [NoSQL Databases](#nosql-databases)
-- [Data Ingestion & Integration](#data-ingestion--integration)
+- [Data Ingestion & Integration](#data-ingestion-integration)
 - [Workflow Orchestration](#workflow-orchestration)
-- [Resource Management & Cluster Computing](#resource-management--cluster-computing)
-- [Monitoring, Governance & Quality](#monitoring-governance--quality)
+- [Resource Management & Cluster Computing](#resource-management-cluster-computing)
+- [Monitoring, Governance & Quality](#monitoring-governance-quality)
 - [Cloud Big Data Platforms](#cloud-big-data-platforms)
 - [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of frameworks, platforms, tools, architectures, and learning resources for **Big Data**, covering distributed storage, batch and stream processing, analytics engines, and large-scale data infrastructure.
 
 ## Foundations & Concepts
 
@@ -126,16 +127,19 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Spark Documentation](https://spark.apache.org/docs/latest/) – Official guides for Apache Spark.
 - [Kafka Documentation](https://kafka.apache.org/documentation/) – Official Kafka concepts and tutorials.
 - [Hadoop Training](https://hadoop.apache.org/docs/current/) – Hadoop ecosystem documentation.
 
 ### Guides
+
 - [Designing Data-Intensive Applications](https://dataintensive.net/) – Foundational book on scalable data systems.
 - [Big Data Architecture Patterns](https://learn.microsoft.com/azure/architecture/guide/architecture-styles/big-data) – Common patterns for big data solutions.
 - [Streaming Systems](https://www.oreilly.com/library/view/streaming-systems/9781491983867/) – Concepts and architectures for stream processing.
 
 ### Courses
+
 - *Big Data Fundamentals* – Distributed systems and data processing basics.
 - *Spark & Streaming Analytics* – Batch and real-time data processing.
 - *Cloud Big Data Engineering* – Building scalable analytics on cloud platforms.
@@ -156,4 +160,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
